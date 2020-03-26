@@ -28,3 +28,13 @@ This is a small list of the properties found within this shader and what they do
 * **Alpha Affects Width:** If enabled, the alpha value of the outline texture modifies how wide the outlines should be in that area. Can be used to taper off outlines on hair or get rid of artifacts.
 * **Screenspace Outlines:** If enabled, outlines will always appear the same size, regardless of how close or how far away you are. Supports clamping settings to ensure the outlines don't get too small from up close, or comically large from a distance.
 * **Outline Mode:** Supports Normal or Outer Only. Normal outlines are regular outlines. Outer Only uses the stencil buffer to only render the outlines on the outer edges of the model. This can help prevent artifacts on the face, or can add stylistic effect.
+
+### Metallic properties
+* **Metallic Mode:** Which metallic mode to use (None, Metallic, Specular). Corresponds to either No Metallic, Metallic or Specular workflows.
+* **Metallic Map:** Metallic workflow only. Defines the metallicness and smoothness of the material. This metallic map is compatible with Standard's metallic maps, meaning it uses the Red channel for Metallic and Alpha for Smoothness. Also supports multiplier sliders to increase or decrease the metallic/smoothness values.
+* **Specular Map:** Specular workflow only. Defines the specular color, specular strength and smoothness of the material. Brighter specular maps result in more strength. Alpha affects Smoothness. Also supports Smoothness slider and HDR color tint.
+
+### Matcap properties
+* **Matcap Mode:** Whether matcaps should be enabled, and whether they should be Additive (spa) or Multiply (sph). In additive mode, the sampled matcap result is simply added on the albedo. In multiply mode, the albedo is multiplied by the sampled matcap. Supports MMD "sphere textures" (spa for additive, sph for multiply).
+* **Matcap Texture:** The Matcap texture to use.
+* **Matcap Strength:** How strong the Matcap effect should be. Default 1.
