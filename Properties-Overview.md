@@ -21,3 +21,10 @@ This is a small list of the properties found within this shader and what they do
 * **Toon Ramp Tinting:** Highly experimental. Can help make colors look less washed out on black-and-white toon ramps. Uses an implementation of Photoshop's soft blend function. Can be expensive on older or mobile GPU's.
 * **Fallback Light Direction:** If the ambient lighting is absolutely flat (or nonexistent) and no dominant light direction can be found, this fallback direction is used instead.
 * **Ramp Masking:** Enables ramp masking feature. Adds up to 4 extra ramp and intensity values for different areas of the material. For more information, see the Toon Ramp Masking page.
+
+### Outline properties (outline shader only)
+* **Outline Width:** The width of the outlines. Actual width can vary wildly based on model export settings and scale, so this value might need tweaking. Default 1.
+* **Outline Texture:** The texture and color tint to use on the outlines. Set this to your main albedo texture with a near-black or gray tint to get outlines that are softly tinted to your model's color, or leave the texture blank to have solid-colored outlines.
+* **Alpha Affects Width:** If enabled, the alpha value of the outline texture modifies how wide the outlines should be in that area. Can be used to taper off outlines on hair or get rid of artifacts.
+* **Screenspace Outlines:** Outlines will always appear the same size, regardless of how close or how far away you are. Supports clamping settings to ensure the outlines don't get too small from up close, or comically large from a distance.
+* **Outline Mode:** Supports Normal or Outer Only. Normal outlines are regular outlines. Outer Only uses the stencil buffer to only render the outlines on the outer edges of the model. This can help prevent artifacts on the face, or can add stylistic effect.
