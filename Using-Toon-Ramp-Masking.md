@@ -14,3 +14,5 @@ Now populate the red, green and blue areas with different toon ramps and intensi
 ![The newly fixed model](https://user-images.githubusercontent.com/5961617/77606797-d44dfb00-6f18-11ea-9ac5-adfb15a1012a.png)
 
 ![The shader settings used](https://user-images.githubusercontent.com/5961617/77606846-f21b6000-6f18-11ea-8c41-198e001f208e.png)
+
+_Note: enabling the Toon Ramp Masking feature results in a bit of branching in the shader. While this feature cuts down on drawcalls and improves CPU performance, it results in a little bit more strain on the GPU. The performance impact on the GPU is extremely small on modern GPU's, but mobile platforms might experience problems._
