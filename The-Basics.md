@@ -11,3 +11,9 @@ _Note: if you're switching from Noenoe, the shader will set up some of the defau
 
 Some properties have help buttons on the right-hand side. Click these to expand or collapse help boxes.
 ![An expanded help box for Toon Ramp Masking](https://user-images.githubusercontent.com/5961617/77678927-2ed76d80-6f92-11ea-902d-15ac91220683.png)
+
+## Toon Ramps
+
+The property that has the most impact is the toon ramp texture. You can select sharper or softer toon ramp textures to change the way the lighting looks. After choosing a toon ramp texture, tweak the intensity, saturation and toon contrast levels to your liking.
+
+The shader comes with a few premade toon ramps already, but toon ramps from other sources will work just as well. The texture can be either a horizontal or a vertical toon ramp. The most important thing is that you have to set the texture's wrap mode to "Clamp" in the texture's import settings. The texture itself must be a horizontal or vertical toon ramp with the dark side on the left or the bottom.
