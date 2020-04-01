@@ -17,3 +17,5 @@ Some properties have help buttons on the right-hand side. Click these to expand 
 The property that has the most impact is the toon ramp texture. You can select sharper or softer toon ramp textures to change the way the lighting looks. After choosing a toon ramp texture, tweak the intensity, saturation and toon contrast levels to your liking.
 
 The shader comes with a few premade toon ramps already, but toon ramps from other sources will work just as well. The texture can be either a horizontal or a vertical toon ramp. The most important thing is that you have to set the texture's wrap mode to "Clamp" in the texture's import settings. The texture itself must be a horizontal or vertical toon ramp with the dark side on the left or the bottom.
+
+For more information about the technical details, see the [[Technical Overview page. | Technical Overview]]
