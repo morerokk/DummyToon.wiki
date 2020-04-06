@@ -38,3 +38,14 @@ This is a small list of the properties found within this shader and what they do
 * **Matcap Mode:** Whether matcaps should be enabled, and whether they should be Additive (spa) or Multiply (sph). In additive mode, the sampled matcap result is simply added on the albedo. In multiply mode, the albedo is multiplied by the sampled matcap. Supports MMD "sphere textures" (spa for additive, sph for multiply).
 * **Matcap Texture:** The Matcap texture to use.
 * **Matcap Strength:** How strong the Matcap effect should be. Default 1.
+
+### Rimlight properties
+* **Rimlight Mode:** Which rimlight mode to use (Off, Add, Mix). In Add mode, the rimlight color is added onto the albedo. In Mix mode, the rimlight color is mixed in with the albedo.
+* **Rimlight Texture:** A texture map and a color tint that defines which color the rimlight should be on various parts of the surface. Alpha affects rimlight strength. Lower alpha values are recommended.
+* **Rimlight Width:** The width of the rimlight effect. As this value decreases, the rimlight gets less intense on surfaces that are facing the camera, and becomes more noticeable on grazing angles.
+* **Invert Rimlight:** If enabled, the rimlight value is instead inverted, meaning that rimlights get more intense as surfaces are facing the camera.
+
+### Misc properties
+* **Detail Normal Map:** A detail normal map with Scale property. Supports Tiling and Offset that is separate from all the other textures. Can be combined with regular normal maps.
+* **UV Map:** Which UV Map to use for the detail normals (UV0 or UV1). Keep in mind that if UV0 is used, the tiling and offset values from the Main section is pre-applied. If you want different tiling/offset values for the detail normals, you have to undo this tiling and offset transformation in the Misc section.
+* **Alpha To Coverage:** Enables alpha to coverage, which is basically anti-aliased cutout using MSAA, making the cutout look smoother and also behave better from a distance. When using this feature, you should enable "Mipmaps preserve coverage" in the main texture's import settings.
