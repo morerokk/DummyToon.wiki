@@ -31,6 +31,8 @@ Additive ramps will always override other toon ramps, even those defined in ramp
 
 The "Additive Only" option generally looks the best, but can cause very slight popping when a lot of very bright realtime directional lights are present. The "Always" option will not do this, but the non-additive ramps will be less pronounced when using this mode.
 
+* **Additive Ramp:** The ramp texture to use for additive ramping. This should generally always be a black-and-white ramp that ends in pure black.
+
 ### Outline properties (outline shader only)
 * **Outline Width:** The width of the outlines. Actual width can vary wildly based on model export settings and scale, so this value might need tweaking. Default 1.
 * **Outline Texture:** The texture and color tint to use on the outlines. Set this to your main albedo texture with a near-black or gray tint to get outlines that are softly tinted to your model's color, or leave the texture blank to have solid-colored outlines.
