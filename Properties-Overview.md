@@ -22,6 +22,15 @@ This is a small list of the properties found within this shader and what they do
 * **Fallback Light Direction:** If the ambient lighting is absolutely flat (or nonexistent) and no dominant light direction can be found, this fallback direction is used instead.
 * **Ramp Masking:** Enables ramp masking feature. Adds up to 4 extra ramp and intensity values for different areas of the material. For more information, see the Toon Ramp Masking page.
 
+**Additive Ramp Mode:** Which additive ramp mode to use.
+* None: The regular toon ramps are used.
+* Additive Only: All realtime lights use the Additive Ramp texture, except the most important realtime directional light.
+* Always: All realtime lights use the Additive Ramp texture.
+
+Additive ramps will always override other toon ramps, even those defined in ramp masking. When additive ramping is used, the regular toon ramp is only used for the base lighting from the environment.
+
+The "Additive Only" option generally looks the best, but can cause very slight popping when a lot of very bright realtime directional lights are present. The "Always" option will not do this, but the non-additive ramps will be less pronounced when using this mode.
+
 ### Outline properties (outline shader only)
 * **Outline Width:** The width of the outlines. Actual width can vary wildly based on model export settings and scale, so this value might need tweaking. Default 1.
 * **Outline Texture:** The texture and color tint to use on the outlines. Set this to your main albedo texture with a near-black or gray tint to get outlines that are softly tinted to your model's color, or leave the texture blank to have solid-colored outlines.
